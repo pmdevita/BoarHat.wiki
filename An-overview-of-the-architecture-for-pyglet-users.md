@@ -17,6 +17,6 @@ Scene-wide logic is intended to live here.
 
 ## Layer
 
-Subclass of pyglet.graphics.Group. Orders itself based on the Scene's LayerManager. 
+Subclass of pyglet.graphics.Group. Orders itself based on the Scene's LayerManager. Layer-wide logic is intended to live here.
 
 Batch is automatically passed on from parent (Scene or Layer) to child (Layer, Sprite, or other object)
